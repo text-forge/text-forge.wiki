@@ -2,7 +2,7 @@
 
 This wiki is here to complement the official [Text Forge documentation](https://text-forge.github.io/docs/) with practical guides, examples, and community-driven notes.
 
-If you're new to Text Forge, we recommend starting with the [Introduction](https://text-forge.github.io/docs/introduction/) and [Setup Guide](https://text-forge.github.io/docs/setup/) on the main site.
+If you're new to Text Forge, we recommend starting with the [Introduction](https://text-forge.github.io/docs/introduction/) and [Setup Guide](https://text-forge.github.io/docs/setup/) in documentations.
 
 ---
 
@@ -10,7 +10,7 @@ If you're new to Text Forge, we recommend starting with the [Introduction](https
 
 This wiki focuses on:
 
-- 🧩 Tips for customizing Modes and Packages
+- 🧩 Tips for customizing Modes and Mode Kits
 - 🛠️ Developer notes for extending Text Forge
 - 📦 Examples of real-world configurations
 - 🧪 Experimental features and community hacks
