@@ -17,3 +17,10 @@ A: We have some complete guides about modes:
 ## Q: How do I know which mode I'm in?
 
 A: You can use **Mode Viewer* button, in bottom-right of editor window, you can see a `Current Mode: Example` button, there is your current mode name. You can click on this button to see list of available modes and file extensions.
+
+---
+
+## 🤝 Contribution
+
+**How to add a new question?**
+If you have a question that isn't here, please raise it in [Discussions](https://github.com/textforge/discussions).
