@@ -16,6 +16,9 @@ This wiki focuses on:
 - 🧪 Experimental features and community hacks
 - ❓ Troubleshooting notes not covered in the docs
 
+> [!Note]
+> The wiki is not yet complete. If you have a question that you think should be answered here but you can't find it, feel free to ask in [Discussions](https://github.com/text-forge/text-forge/discussions)!
+
 ---
 
 ## 📚 Official Docs
