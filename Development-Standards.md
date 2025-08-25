@@ -222,7 +222,7 @@ These naming conventions follow the Godot Engine style. Breaking these will make
 - Use **PascalCase** for class and node names. Also use **PascalCase** when loading a class into a constant or a variable.
 - Use **snake_case** to name functions and variables.
 - Prepend a single underscore (`_`) to virtual methods functions the user must override, private functions, and private variables
-- Use the past tense to name signals, add a `req_` prefix if necessary.
+- Use the past tense to name signals, or simple form for requests.
 - Write constants with **CONSTANT_CASE**, that is to say in all caps with an underscore (_) to separate words.
 - Use **PascalCase** for enum names and keep them singular, as they represent a type. Use **CONSTANT_CASE** for their members, as they are constants.
 - Write enums with each item on its own line. This allows adding documentation comments above each item more easily, and also makes for cleaner diffs in version control when items are added or removed.
