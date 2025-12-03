@@ -2,11 +2,22 @@
 
 This document is prepared to define development standards in the Text Forge project. Its goal is to create cohesion, maintain code quality, and facilitate collaboration between developers. Adhering to these standards ensures that the project code remains stable, readable, and maintainable. This guide includes coding style principles, best practices, and procedures for participating in development.
 
+## Quick Navigation
+- [Goals & Philosophy](#goals--philosophy)
+- [Code Style Guide](#code-style-guide)
+- [Best Practices](#best-practices)
+- [Documentation](#documentation)
+- [Useful Resources & Other Links](#useful-resources--other-links)
+
+---
+
 ## Goals & Philosophy
 
 The goal of this document is to establish a common development language among developers, maintain code quality, and facilitate collaboration throughout the development cycle. Adhering to these principles ensures that the project remains reliable, maintainable, and scalable over time.
 
 We believe that code quality is as important as its functionality. These standards are defined to ensure code readability, integrity, and sustainability. Our philosophy is based on three principles: simplicity in design, clarity in implementation, and effective collaboration.
+
+[Back to top](#quick-navigation)
 
 ---
 
@@ -366,6 +377,8 @@ With these rules:
 
 </details>
 
+[Back to top](#quick-navigation)
+
 ---
 
 ## Best Practices
@@ -375,6 +388,8 @@ This section includes patterns and recommendations that enhance the overall qual
 > [!Caution]
 > This section content isn't ready.
 
+[Back to top](#quick-navigation)
+
 ---
 
 ## Documentation
@@ -383,6 +398,9 @@ All important parts of the code should have appropriate Documentation Comments s
 
 > [!Caution]
 > This section content isn't ready.
+
+[Back to top](#quick-navigation)
+
 ---
 
 ## Useful Resources & Other Links
@@ -390,3 +408,5 @@ All important parts of the code should have appropriate Documentation Comments s
 In this section, helpful links to similar internal resources and some external resources that were considered in writing this document are introduced:
 - [GDScript Topic in Godot Docs](https://docs.godotengine.org/en/4.4/tutorials/scripting/gdscript/index.html)
 - [Godot Best Practices](https://docs.godotengine.org/en/4.4/tutorials/best_practices/index.html)
+
+[Back to top](#quick-navigation)
