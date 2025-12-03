@@ -21,7 +21,11 @@ Style guides aren't meant as hard rulebooks. At times, you may not be able to ap
 > [!Note]
 > Some of these items may not be observed in the current codes. You can join the contributors by correcting them based on this section!
 
-Here is a complete class example based on these guidelines:
+<details>
+<summary>Click to show</summary>
+
+<details>
+<summary>Here is a complete class example based on these guidelines</summary>
 
 ```gdscript
 class_name SimpleTokenizer
@@ -93,6 +97,7 @@ class InternalTokenizeDatabase extedns Database:
 	func _init():
 		db = DatabseUtils.load_tfdb("res://data/database/tokenizer.tfdb)
 ```
+</details>
 
 ### Formatting
 
@@ -100,6 +105,10 @@ class InternalTokenizeDatabase extedns Database:
 - Use Tabs instead of spaces for indentation.
 - Each indent level should be one greater than the block containing it.
 - Use 2 indent levels to distinguish continuation lines from regular code blocks, exceptions to this rule are arrays, dictionaries, and enums. Use a single indentation level to distinguish continuation lines:
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 enum OptionTypes {
 	SEPARATOR = -1,
@@ -113,9 +122,14 @@ add_child(Factory.file_dialog(FileDialog.FILE_MODE_OPEN_FILE,
 		FileDialog.ACCESS_FILESYSTEM, ["*.ini,*.cfg;INI configuration file"], 
 		_import_mode, true, OS.get_system_dir(OS.SYSTEM_DIR_DOWNLOADS))
 ```
+</details>
 
 #### Trailing comma
 - Use a trailing comma on the last line in arrays, dictionaries, and enums. This results in easier refactoring and better diffs in version control as the last line doesn't need to be modified when adding new elements. Trailing commas are unnecessary in single-line lists, so don't add them in this case:
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 var array = [
 	1,
@@ -125,6 +139,7 @@ var array = [
 
 var array = [1, 2, 3]
 ```
+</details>
 
 #### Blank lines
 - Surround functions and class definitions with two blank lines.
@@ -139,6 +154,10 @@ var array = [1, 2, 3]
 
 #### Format multiline statements for readability.
 - For readability, break long `if` statements/ternary expressions into multiple lines with **2** indent levels. GDScript allows line wrapping with parentheses (preferred for easier refactoring) or backslashes. Place `and`/`or` keywords at the start of continued lines:
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 var angle_degrees = 135
 var quadrant = (
@@ -155,6 +174,7 @@ if (
 ):
 	pass
 ```
+</details>
 
 #### Avoid unnecessary parentheses
 - Avoid parentheses in expressions and conditional statements. Unless necessary for order of operations or wrapping over multiple lines, they only reduce readability.
@@ -174,6 +194,11 @@ if (
 #### Whitespace
 - Always use one space around operators and after commas.
 - Avoid extra spaces in dictionary references and function calls. One exception to this is for **single-line dictionary declarations**, where a space should be added after the opening brace and before the closing brace. This makes the dictionary easier to visually distinguish from an array, as the [] characters look close to {} with most fonts.
+- Don't use spaces to align expressions vertically.
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 position.x = 5
 position.y = target_position.y + 10
@@ -182,10 +207,14 @@ my_array = [4, 5, 6]
 my_dictionary = { key = "value" }
 print("foo")
 ```
-- Don't use spaces to align expressions vertically.
+</details>
 
 #### Quotes
 - Use double quotes unless single quotes make it possible to escape fewer characters in a given string. See the examples below:
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 # Normal string.
 print("hello world")
@@ -199,13 +228,20 @@ print('hello "world"')
 # Both quote styles would require 2 escapes; prefer double quotes if it's a tie.
 print("'hello' \"world\"")
 ```
+</details>
+
 #### Numbers
 - Don't omit the leading or trailing zero in floating-point numbers. Otherwise, this makes them less readable and harder to distinguish from integers at a glance.
 - Use lowercase for letters in hexadecimal numbers, as their lower height makes the number easier to read.
 - Take advantage of GDScript's underscores in literals to make large numbers more readable. (More than 1000000)
 
 ### Naming conventions
-These naming conventions follow the Godot Engine style. Breaking these will make your code clash with the built-in naming conventions, leading to inconsistent code. As a summary table:
+These naming conventions follow the Godot Engine style. Breaking these will make your code clash with the built-in naming conventions, leading to inconsistent code. 
+
+
+<details>
+<summary>Summary table</summary>
+
 | Type         | Convention    | Example                     |
 |--------------|-------------- | --------------------------- |
 | File names   | snake_case    | `yaml_parser.gd`            |
@@ -217,6 +253,7 @@ These naming conventions follow the Godot Engine style. Breaking these will make
 | Constants    | CONSTANT_CASE | `const MAX_SPEED = 200`     |
 | Enum names   | PascalCase    | `enum Element`              |
 | Enum members | CONSTANT_CASE | `{EARTH, WATER, AIR, FIRE}` |
+</details>
 
 - Use **snake_case** for file names. For named classes, convert the PascalCase class name to snake_case.
 - Use **PascalCase** for class and node names. Also use **PascalCase** when loading a class into a constant or a variable.
@@ -228,7 +265,10 @@ These naming conventions follow the Godot Engine style. Breaking these will make
 - Write enums with each item on its own line. This allows adding documentation comments above each item more easily, and also makes for cleaner diffs in version control when items are added or removed.
 
 ### Code order
-Organize code this way:
+
+<details>
+<summary>Organize code this way</summary>
+
 ```gdscript
 01. @tool, @icon, @static_unload
 02. class_name
@@ -257,6 +297,8 @@ Organize code this way:
 17. signal callbacks
 18. subclasses
 ```
+</details>
+
 And put the class methods and variables in the following order depending on their access modifiers:
 ```gdscript
 1. public
@@ -280,7 +322,10 @@ For items **05–11** in the Code Order (*signals, enums, constants, static vari
 - **All members of the same group are listed consecutively with no blank lines**.  
   *(e.g., all `signal` declarations in a single block without blank lines in between)*
 - **Exactly one blank line separates different groups** to visually distinguish them.
-- Example:
+
+<details>
+<summary>Example code</summary>
+
 ```gdscript
 signal started
 signal finished
@@ -301,6 +346,7 @@ var current_state: State = State.IDLE
 
 @onready var _timer := Timer.new()
 ```
+</details>
 
 ### Static typing
 Use static typing as much as possible to:
@@ -317,6 +363,8 @@ With these rules:
 - To define the type of an `Array`, enclose the type name in `[]`.
 - Use type casting if necessary and plan for appropriate behavior for `null` value.
 - Keep lines safe as much as possible, the line number will turn green at the left of the script editor when line is safe.
+
+</details>
 
 ---
 
