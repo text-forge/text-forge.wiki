@@ -35,6 +35,9 @@ git merge --no-ff feature-branch
 
 This preserves the feature branch history within the branch graph, while ensuring Main has a single final commit per feature.
 
+> [!Important]
+> Use `#XXXX: PR Title (contributor)` template for merge commits.
+
 ## Optional: Feature Branch Deletion (Contributor)
 
 After merging, contributors may delete the local and remote feature branch:
